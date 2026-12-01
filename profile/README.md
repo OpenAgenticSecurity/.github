@@ -4,6 +4,8 @@
 
 **English** | [中文](README.zh.md)
 
+[Organization website](https://openagenticsecurity.github.io/en.html)
+
 OpenAgenticSecurity publishes guardrails for AI-assisted software development and practical guidance for securing self-hosted agent runtimes.
 
 ## Public repositories

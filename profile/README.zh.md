@@ -4,6 +4,8 @@
 
 [English](README.md) | **中文**
 
+[组织官网](https://openagenticsecurity.github.io/)
+
 OpenAgenticSecurity 发布面向 AI 辅助软件开发的工程护栏，以及加固自托管 Agent 运行环境的实践指南。
 
 ## 公开仓库
